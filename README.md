@@ -1,5 +1,5 @@
 <p align="center">
- <a href="https://pedro.is-a.dev">
+ <a href="https://itspedro.github.io">
   <picture>
    <source media="(prefers-reduced-motion: reduce)" srcset="https://age.preis-ctt-c73.workers.dev/?still" />
    <source media="(prefers-color-scheme: dark)" srcset="https://age.preis-ctt-c73.workers.dev/?dark" />
