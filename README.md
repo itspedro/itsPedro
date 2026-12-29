@@ -1,7 +1,9 @@
 <p align="center">
- <a href="https://itspedro.github.io/age">
+ <a href="https://pedro.is-a.dev">
   <picture>
-   <img src="https://itspedro.github.io/age/age-badge.svg" alt="Pedro's age" />
+   <source media="(prefers-reduced-motion: reduce)" srcset="https://age.preis-ctt-c73.workers.dev/?still" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://age.preis-ctt-c73.workers.dev/?dark" />
+   <img src="https://age.preis-ctt-c73.workers.dev/" alt="Pedro's age, still counting" />
   </picture>
  </a>
 </p>
